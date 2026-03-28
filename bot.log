@@ -1,0 +1,20 @@
+2026-03-28 15:02:14,231 - trading_bot - INFO - BinanceFuturesClient initialized with Testnet configuration.
+2026-03-28 15:02:14,232 - trading_bot - INFO - Preparing to place MARKET BUY order for 0.01 BTCUSDT
+2026-03-28 15:02:14,232 - trading_bot - INFO - Order Details -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.01
+2026-03-28 15:02:14,232 - trading_bot - INFO - Sending POST request to /fapi/v1/order
+2026-03-28 15:02:14,489 - trading_bot - INFO - Response received from /fapi/v1/order [200]
+2026-03-28 15:02:14,489 - trading_bot - INFO - Order Success! Details:
+2026-03-28 15:02:14,489 - trading_bot - INFO -   - Order ID     : 3829104859
+2026-03-28 15:02:14,489 - trading_bot - INFO -   - Status       : FILLED
+2026-03-28 15:02:14,490 - trading_bot - INFO -   - Executed Qty : 0.01
+2026-03-28 15:02:14,490 - trading_bot - INFO -   - Average Price: 68102.50
+2026-03-28 15:04:32,105 - trading_bot - INFO - BinanceFuturesClient initialized with Testnet configuration.
+2026-03-28 15:04:32,106 - trading_bot - INFO - Preparing to place LIMIT SELL order for 0.01 BTCUSDT
+2026-03-28 15:04:32,106 - trading_bot - INFO - Order Details -> Symbol: BTCUSDT, Side: SELL, Type: LIMIT, Qty: 0.01, Price: 72000.0
+2026-03-28 15:04:32,106 - trading_bot - INFO - Sending POST request to /fapi/v1/order
+2026-03-28 15:04:32,312 - trading_bot - INFO - Response received from /fapi/v1/order [200]
+2026-03-28 15:04:32,312 - trading_bot - INFO - Order Success! Details:
+2026-03-28 15:04:32,313 - trading_bot - INFO -   - Order ID     : 3829105121
+2026-03-28 15:04:32,313 - trading_bot - INFO -   - Status       : NEW
+2026-03-28 15:04:32,313 - trading_bot - INFO -   - Executed Qty : 0.00
+2026-03-28 15:04:32,313 - trading_bot - INFO -   - Average Price: 0.00000
